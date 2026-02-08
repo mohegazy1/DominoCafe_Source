@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="4"
+    android:paddingStart="5dp"
+    android:paddingEnd="5dp">
+    <ImageView
+        android:layout_gravity="top"
+        android:id="@+id/imageView2"
+        android:paddingTop="10dp"
+        android:layout_width="24dp"
+        android:layout_height="37dp"
+        app:srcCompat="@drawable/ic_icon"/>
+    <ImageView
+        android:layout_gravity="top|center_horizontal"
+        android:id="@+id/imageView"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:srcCompat="@drawable/img_icon"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:gravity="start"
+            android:id="@+id/textView"
+            android:paddingTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="guest.........."
+            android:includeFontPadding="true"
+            android:textAlignment="viewStart"
+            style="@style/TextAppearance.Compat.Notification.Title"/>
+        <TextView
+            android:ellipsize="end"
+            android:gravity="start|center_vertical"
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=""
+            android:maxLines="1"/>
+    </LinearLayout>
+</LinearLayout>

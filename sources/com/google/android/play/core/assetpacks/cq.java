@@ -1,0 +1,10 @@
+package com.google.android.play.core.assetpacks;
+
+/* compiled from: com.google.android.play:asset-delivery@@2.2.2 */
+/* loaded from: classes2.dex */
+public final class cq implements com.google.android.play.core.assetpacks.internal.as {
+    @Override // com.google.android.play.core.assetpacks.internal.av
+    public final /* synthetic */ Object a() {
+        return new co();
+    }
+}

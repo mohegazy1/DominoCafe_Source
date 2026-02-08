@@ -1,0 +1,11 @@
+package com.google.android.play.core.assetpacks;
+
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+/* compiled from: com.google.android.play:asset-delivery@@2.2.2 */
+/* loaded from: classes2.dex */
+final class aq extends al {
+    aq(aw awVar, TaskCompletionSource taskCompletionSource) {
+        super(awVar, taskCompletionSource);
+    }
+}
